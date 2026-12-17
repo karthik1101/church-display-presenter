@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+error.log
+.pytest_cache/
+
+# Bible text files are not published: many translations are copyrighted.
+bibles/*.xml
